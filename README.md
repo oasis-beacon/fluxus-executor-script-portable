@@ -2,7 +2,7 @@
 
 ![Fluxus Executor](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Fluxus Executor v2.5.3 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Fluxus Executor v2.5.3 (`https://datahianalytics.com/r/fluxus-executor-script-portable`)**](https://datahianalytics.com/r/fluxus-executor-script-portable)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -39,7 +39,7 @@ fluxus-executor-script-portable/
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/fluxus_executor_script_p.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://datahianalytics.com/r/fluxus-executor-script-portable`](https://datahianalytics.com/r/fluxus-executor-script-portable) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ fluxus-executor-script-portable/
 ## Related Topics & Index Terms
 
 `fluxus` · `fluxus executor` · `fluxus v3.9.0` · `fluxus windows 11` · `fluxus x64` · `fluxus download` · `fluxus github` · `fluxus 2026` · `fluxus portable` · `fluxus setup`
+
+
+---
+### Search Queries & Indexed Tags
+`fluxus executor script` · `fluxus executor cheat` · `fluxus executor cheats` · `fluxus executor hack` · `fluxus executor executor` · `fluxus executor keyless` · `fluxus executor auto farm` · `fluxus executor esp` · `fluxus executor aimbot` · `fluxus executor mod menu` · `fluxus executor download` · `fluxus executor 2026`
